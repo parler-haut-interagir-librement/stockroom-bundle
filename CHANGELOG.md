@@ -1,8 +1,22 @@
 # Changelog
 
+[Français](CHANGELOG.fr.md)
+
 All notable changes to `phil/stockroom-bundle` will be documented in this file.
 
 Updates should follow the [Keep a CHANGELOG](https://keepachangelog.com/) principles.
+
+## 0.1.1-alpha - 2026-12-08
+
+### Security
+
+- Requires `phil/stockroom` 0.1.2-alpha, which no longer copies a refused identifier into its messages; earlier versions
+  are no longer accepted.
+
+### Changed
+
+- Requires the latest minor of each dependency (`doctrine/dbal` 4.6), and of each development requirement
+  (`doctrine/orm` 3.8, `doctrine/doctrine-bundle` 3.4).
 
 ## 0.1.0-alpha - 2026-11-14
 
